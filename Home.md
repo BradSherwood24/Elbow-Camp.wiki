@@ -1,1 +1,1 @@
-Welcome to the solo_project wiki!
+Welcome to the Elbow Camp wiki!
