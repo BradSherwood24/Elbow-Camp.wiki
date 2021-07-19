@@ -11,7 +11,7 @@ Elbow Camp is a Hip Camp clone.
 * Logged out users are directed to the home page. 
 
 2. Listings
-* logged in users can create, update, delete or view their listings from their profile page, demo users cannot. 
+* logged in users can create, update, delete or view their listings from their profile page. 
 * Logged out users can view listings.
 * Listing page will show images and description of all listings.
 * listings are ordered by their created date or search.
