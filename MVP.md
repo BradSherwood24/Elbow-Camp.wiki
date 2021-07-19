@@ -23,17 +23,17 @@ Elbow Camp is a Hip Camp clone.
 * Each individual listing will show a schedule of booked dates and open dates.
 * All users can view bookings.
 
-4. Selected listing page
-* Logged in users can create, edit or delete bookings, and reviews from here.
-* View only for logged out users.
-* Each listing will have its own page consisting of description, images, reviews, bookings, and address.
-
-5. Reviews
+4. Reviews
 * Logged in users can create, edit, or delete reviews from both individual listing page, and profile page.
 * View only for logged out users.
 * On the selected listing page reviews will be at the bottom of the page.
 * Reviews will include a comment and a rating.
 * The rating is not required.
+
+5. Selected listing page
+* Logged in users can create, edit or delete bookings, and reviews from here.
+* View only for logged out users.
+* Each listing will have its own page consisting of description, images, reviews, bookings, and address.
 
 6. Home page
 * The home page will display top ten most booked listings
