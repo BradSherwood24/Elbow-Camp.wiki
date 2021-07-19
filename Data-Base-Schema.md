@@ -29,8 +29,8 @@
 | id          | integer    | not null , PK |
 | spotId      | integer    | not null, FK  |
 | userId      | integer    | not null ,FK  |
-| startDate   | boolean    | not null      |
-| endDate     | boolean    | not null      |
+| startDate   | date       | not null      |
+| endDate     | date       | not null      |
 * spotId references Spots, userId references Users
 
 # Images
