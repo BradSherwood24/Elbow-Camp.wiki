@@ -18,8 +18,8 @@
 | city        | string     | not null      |
 | state       | string     | not null      |
 | country     | string     | not null      |
-| lat         | string     | not null      |
-| long        | string     | not null      |
+| lat         | decimal    | not null      |
+| long        | decimal    | not null      |
 | price       | number     | not null      |
 * userId references Users, typeId references Types
 
