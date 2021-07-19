@@ -7,7 +7,7 @@
 | hashedPassword  | string     | not null     |
 * username:Unique, email:unique 
 
-# spots
+# listings
 | Column Name |  Data Type |   Details     |
 |:-----------:|:----------:|:-------------:|
 | id          | integer    | not null , PK |
