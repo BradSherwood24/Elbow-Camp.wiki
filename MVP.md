@@ -8,18 +8,14 @@ Elbow Camp is a Hip Camp clone.
 * Demo login, take a tour button
 * Users can't use certain features /Ex cannot create or book listing ( only view )
 * logged in users are directed to their profile page 
-> includes their listings and bookings 
-> has a past bookings, and reviews displayed  
-> when the user is logged out sent home page
 
-2.listings
+2. Listings
 * logged in users can create, update, delete or view their listings from their profile page. 
-* Listing page will show images and description of the listing
-> listings are ordered by their created date
-> each individual listing will show a schedule of booked dates and open dates
+* Listing page will show images and description of all listings
+* listings are ordered by their created date or search
 
 3. bookings
-* Bookings will be shown on the listings page
+* Each individual listing will show a schedule of booked dates and open dates
 * All users can view bookings 
 * Logged in users can schedule a booking on that listings page, also they can edit or delete their bookings
 
@@ -35,6 +31,11 @@ Elbow Camp is a Hip Camp clone.
 6. Home page
 * The home page will display top ten most booked listings
 * It will also display the highest rated listings
+
+7. Profile page
+* Each user has a profile page
+* Profile page shows a users bookings and listings, they can create, update, or delete listings from here
+* Also their profile page will show their reviews and past spots
 
 
 Bonus
