@@ -6,7 +6,7 @@ Elbow Camp is a Hip Camp clone.
 1. New Authentication creation, login, log out, demo log in.
 * User can sign up, log in, log out.
 * Demo login, take a tour button.
-* Users can't use certain features Ex: cannot create or book listing ( only view ).
+* Logged out users can't use certain features Ex: cannot create or book listing ( only view ).
 * Logged in users are directed to their profile page.
 * Logged out users are directed to the home page. 
 
