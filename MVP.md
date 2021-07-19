@@ -27,4 +27,17 @@ Elbow Camp is a Hip Camp clone.
 * Each listing will have its own page consisting of description, images, reviews, bookings, and address.
 * logged in users can create, edit or delete bookings from here 
 
+5. Reviews
+* On the selected listing page reviews will be at the bottom of the page.
+* Reviews will include a comment and a rating.
+* The rating is not required.
+
+6. Home page
+* The home page will display top ten most booked listings
+* It will also display the highest rated listings
+
+
 Bonus
+1. Implement search feature for listings
+2. Implement messaging 
+3. Implement google maps
