@@ -13,6 +13,7 @@
 | id          | integer    | not null , PK |
 | title       | string     | not null      |
 | userId      | integer    | not null, FK  |
+| typeId      | integer    | not null, FK  |
 | address     | string     | not null      |
 | city        | string     | not null      |
 | state       | string     | not null      |
@@ -20,7 +21,7 @@
 | lat         | string     | not null      |
 | long        | string     | not null      |
 | price       | number     | not null      |
-* userId references Users 
+* userId references Users, typeId references Types
 
 # Bookings ( joins table )
 | Column Name |  Data Type |   Details     |
